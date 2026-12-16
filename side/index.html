@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saksarbeid</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div id="tak"></div>
+<main id="rom"><p class="tomt">Siden trenger JavaScript.</p></main>
+<!-- lapp: vises bare hvis nettleseren ikke slipper siden til utklippstavla. si: leses opp av skjermlesere. -->
+<div id="lapp" class="lapp" hidden></div>
+<div id="si" class="skjult" role="status" aria-live="polite"></div>
+<!-- ganger.js: arbeidsgangene. eksempel-data.js: oppdiktede saker, vises til /saker har skrevet data.js.
+     side.js henter data.js selv hvis den finnes, og tegner siden. -->
+<script src="ganger.js"></script>
+<script src="eksempel-data.js"></script>
+<script src="side.js"></script>
+</body>
+</html>

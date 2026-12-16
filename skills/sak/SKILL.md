@@ -33,8 +33,12 @@ Før det som er avklart, i `.saker/<saksnummer>.md` i repoet. Notatet er hukomme
 skrives fra det. Finnes notatet fra før, les det og fortsett på steget som står der. Sørg for at `.saker/` står i
 `.git/info/exclude`, så notatene aldri blir med i en commit.
 
-Notatet har disse delene: Steg (hvor saken står nå), Hva saken ber om, Akseptkriterier, Spørsmål og svar, Plan og
-bolker, Berørt kode, Kontrollert (med commit), Ikke kontrollert, Se særlig på, Funn utenfor saken.
+Notatet har disse delene: Steg (hvor saken står nå, og hvem den venter på: brukeren, deg eller noen andre), Hva
+saken ber om, Akseptkriterier, Spørsmål og svar, Plan og bolker, Berørt kode, Kontrollert (med commit), Ikke
+kontrollert, Se særlig på, Funn utenfor saken.
+
+Bruker brukeren sakssiden, oppdaterer du saken der hver gang du stopper og venter, slik skillen `saker` beskriver
+under «Oppdater én sak». Finnes ikke siden, hopper du over det uten å spørre.
 
 ## 1. Forstå
 

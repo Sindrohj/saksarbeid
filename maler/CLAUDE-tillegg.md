@@ -1,9 +1,11 @@
 ## Saksarbeid
 
 <!-- Lim dette inn i CLAUDE.md i repoet, og fyll ut det som står i vinkelparenteser.
-     Skillene /sak, /review-pr, /review-svar og /hastefeil leser det herfra. -->
+     Skillene /sak, /review-pr, /review-svar, /hastefeil og /saker leser det herfra. -->
 
 - **Saksystem:** Azure DevOps, organisasjon `<organisasjon>`, prosjekt `<prosjekt>`.
+- **Mine saker:** `<spørringen som gir sakene dine, for eksempel: tildelt meg og ikke lukket>`. Brukes av `/saker`.
+- **Sakssiden:** `<mappa der pakka saksarbeid ligger>/side`. `/saker` skriver `data.js` dit.
 - **Hovedgren:** `main`. Grener for saker heter `sak/<saksnummer>-kort-navn`.
 - **Kontroll:** `<kommandoen som kjører testpakke, bygg og lint>`. Det er den samme som kjører på PR-en.
 - **Språk:** commit-meldinger og PR-tekst skrives på `<norsk eller engelsk>`. Commit-meldinger slutter med

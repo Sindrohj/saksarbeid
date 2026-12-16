@@ -26,7 +26,8 @@ PR-teksten.
 - Vis inndelingen, og for hver kommentar hva du foreslår: rette, svare eller ta opp.
 - Der du er uenig, sier du det og foreslår et svar med begrunnelse. Du retter ikke i stillhet noe du mener er feil
   å rette, og du lar ikke være å rette uten å si hvorfor.
-- **Stopp.** Vent på ja fra brukeren.
+- **Stopp.** Vent på ja fra brukeren. Bruker brukeren sakssiden, oppdaterer du saken der først, slik skillen
+  `saker` beskriver under «Oppdater én sak».
 
 ## 3. Rett
 
